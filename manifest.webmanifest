@@ -1,0 +1,9 @@
+{
+  "name": "TRUELOVE Dating App",
+  "short_name": "TRUELOVE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f0f2f5",
+  "theme_color": "#1877f2",
+  "description": "A safer space to meet genuine people."
+}

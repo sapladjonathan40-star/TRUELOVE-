@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1877f2">
+  <title>TRUELOVE — Meet someone real</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">TRUE<span>LOVE</span><small>Meet someone real.</small></div>
+    <nav aria-label="Main navigation">
+      <button class="nav active" data-view="home">⌂ <span>Home</span></button>
+      <button class="nav" data-view="discover">♡ <span>Discover</span></button>
+      <button class="nav" data-view="messages">✉ <span>Messages</span></button>
+      <button class="nav" data-view="profile">☻ <span>Profile</span></button>
+    </nav>
+    <div class="shield">🛡️ <span>Safe dating</span></div>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="side-profile"><div class="avatar blue">T</div><div><b>Welcome to TRUELOVE</b><small>Your safe dating space</small></div></div>
+      <a href="#home">🏠 Home feed</a>
+      <a href="#discover">💙 Discover people</a>
+      <a href="#messages">💬 Messages</a>
+      <a href="#safety">🛡️ Safety center</a>
+      <div class="safety-note"><b>Safety reminder</b><p>Huwag magpadala ng pera o OTP sa taong nakilala online.</p></div>
+    </aside>
+
+    <section class="feed" id="appView">
+      <div class="welcome card">
+        <div><p class="eyebrow">WELCOME TO TRUELOVE</p><h1>Real people. <span>Real connections.</span></h1><p>Makakilala nang ligtas at may respeto.</p></div>
+        <div class="heart">♥</div>
+      </div>
+      <div class="notice"><span>🛡️</span><div><b>Scam alert</b><p>Hindi kailanman hihingi ang TRUELOVE ng password, OTP, o bayad para ma-verify ka.</p></div></div>
+      <div class="card composer"><div class="avatar blue">T</div><button id="postPrompt">Share something about yourself…</button></div>
+      <article class="card post">
+        <div class="post-head"><div class="avatar pink">M</div><div><b>Mika <span class="verified">✓ Verified</span></b><small>Sample profile · 2 hours ago</small></div><span class="dots">•••</span></div>
+        <div class="post-body"><p>Hello! Mahilig ako sa music, beach, at meaningful conversations. 😊</p><div class="sample-photo">🌅<small>Sample post image</small></div></div>
+        <div class="post-actions"><button>♡ Like</button><button>💬 Comment</button><button>↗ Share</button></div>
+      </article>
+      <article class="card post">
+        <div class="post-head"><div class="avatar green">J</div><div><b>Juan <span class="verified">✓ Verified</span></b><small>Sample profile · Yesterday</small></div><span class="dots">•••</span></div>
+        <div class="post-body"><p>Looking for genuine friendship first. No pressure, just good vibes. 👋</p></div>
+        <div class="post-actions"><button>♡ Like</button><button>💬 Comment</button><button>↗ Share</button></div>
+      </article>
+      <p class="prototype">Prototype preview — sample profiles lang ito. Wala pang totoong users o chat.</p>
+    </section>
+
+    <aside class="rightbar">
+      <div class="card safety-card"><div class="safety-icon">🛡️</div><h3>TRUELOVE Safety</h3><p>Unahin ang kaligtasan. I-report ang kahina-hinalang account.</p><button class="primary" id="reportBtn">Report a scammer</button></div>
+      <div class="card tips"><h3>Dating safety tips</h3><p>✓ Huwag magpadala ng pera.</p><p>✓ Huwag ibigay ang OTP o password.</p><p>✓ Mag-video call bago makipagkita.</p><p>✓ Makipagkita sa pampublikong lugar.</p></div>
+    </aside>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
